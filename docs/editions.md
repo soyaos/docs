@@ -32,9 +32,9 @@ roles you run, who runs them, and how they federate.
 ## Switching editions
 
 There is no separate install. To upgrade from `Spark` to `Studio`, run
-`soyaos serve --role moon` instead of `soyaos run`. To upgrade from
+`soya serve --role moon` instead of `soya run`. To upgrade from
 `Studio` to `Atelier`, point a second machine at the same Moon via
-`soyaos join`.
+`soya join`.
 
 See [Architecture](./architecture.md) for the role model behind the
 table.

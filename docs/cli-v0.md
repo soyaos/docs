@@ -2,12 +2,12 @@
 id: cli-v0
 title: CLI v0 reference
 sidebar_position: 5
-description: Verbs exposed by the soyaos binary in v0.
+description: Verbs exposed by the soya binary in v0.
 ---
 
 # CLI v0 reference
 
-The `soyaos` binary exposes the verbs below in v0. Each verb is stable
+The `soya` binary exposes the verbs below in v0. Each verb is stable
 within v0 — flags may be **added**, never removed.
 
 ## Global flags
@@ -18,11 +18,11 @@ within v0 — flags may be **added**, never removed.
 --json               Emit JSON-only on stdout (no progress UI)
 ```
 
-## `soyaos version`
+## `soya version`
 
 Print version, commit, build date, and the SoyaPack-v0 schema version.
 
-## `soyaos pack`
+## `soya pack`
 
 Create, validate and run SoyaPack bundles locally.
 
@@ -32,26 +32,26 @@ Create, validate and run SoyaPack bundles locally.
 | `pack validate` | Validate `soyapack.yaml` against the v0 schema.        |
 | `pack lint`     | Stricter checks (style, examples coverage).            |
 
-## `soyaos run`
+## `soya run`
 
 ```
-soyaos run <pack-dir> --input <json|@file>
+soya run <pack-dir> --input <json|@file>
 ```
 
 Runs a SoyaPack in a local Comet sandbox. Streams Scope events to
 stdout when `--json` is set, otherwise renders a compact progress UI.
 
-## `soyaos serve`
+## `soya serve`
 
 ```
-soyaos serve --role <comet|moon|planet>
+soya serve --role <comet|moon|planet>
 ```
 
 Starts a long-lived node in the given role. Multiple `--role` flags are
 allowed — `--role moon --role comet` is the default for the `Atelier`
 edition.
 
-## `soyaos auth`
+## `soya auth`
 
 | Subcommand               | Purpose                            |
 | ------------------------ | ---------------------------------- |
@@ -60,12 +60,12 @@ edition.
 | `auth keys list`         | List API keys.                     |
 | `auth keys revoke <id>`  | Revoke an API key.                 |
 
-## `soyaos join`
+## `soya join`
 
 Join an existing Moon as a Comet:
 
 ```
-soyaos join --moon https://moon.example.com --token <invite>
+soya join --moon https://moon.example.com --token <invite>
 ```
 
 ## Exit codes

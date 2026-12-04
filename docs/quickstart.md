@@ -7,31 +7,29 @@ description: Run soya:echo in five minutes.
 
 # Quickstart
 
-SoyaOS is in alpha. The Homebrew tap currently has a placeholder checksum, so
-the installation command previously shown here does not work. The
-`https://soyaos.ai/install` script is also unavailable. Download the
-[v0.1.0-alpha.3 release](https://github.com/soyaos/soyaos/releases/tag/v0.1.0-alpha.3)
-for your operating system and architecture instead.
+Download the [SoyaOS alpha release](https://github.com/soyaos/soyaos/releases/tag/v0.1.0-alpha.5)
+for your platform, or run `brew install soyaos/soyaos/soyaos`. If you
+install with Homebrew, use `soya` for the commands below.
 
 ## 1. Install
 
 For example, on Apple Silicon:
 
 ```bash
-curl -fL https://github.com/soyaos/soyaos/releases/download/v0.1.0-alpha.3/soyaos-darwin-arm64 -o soyaos
-chmod +x soyaos
+curl -fL https://github.com/soyaos/soyaos/releases/download/v0.1.0-alpha.5/soya-darwin-arm64 -o soya
+chmod +x soya
 ```
 
 Verify:
 
 ```bash
-./soyaos version
+./soya version
 ```
 
 ## 2. Start Solo
 
 ```bash
-./soyaos start
+./soya start
 ```
 
 Leave this terminal running. The OpenAI-compatible API listens on
@@ -42,10 +40,10 @@ Leave this terminal running. The OpenAI-compatible API listens on
 In another terminal, from the directory containing the binary:
 
 ```bash
-./soyaos agent run echo "hello"
+./soya agent run echo "hello"
 ```
 
-For more commands, run `./soyaos help`. Homebrew's
+For more commands, run `./soya help`. Homebrew's
 [third-party tap trust rule](https://docs.brew.sh/Tap-Trust) also applies after
 the formula is repaired.
 

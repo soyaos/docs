@@ -29,7 +29,7 @@ remove them.
 | `prompts`          | object   | for Agent kind | Map of stage name → relative path to a prompt file.                                          |
 | `tools`            | object   | optional | Map of tool name → declaration (built-in or external).                                            |
 | `templates`        | object   | optional | Map of template name → `html/template` file path. Used by artifact renderers.                      |
-| `examples`         | object   | optional | Map of example name → fixture file. Picked up by `soyaos pack lint`.                              |
+| `examples`         | object   | optional | Map of example name → fixture file. Picked up by `soya pack lint`.                              |
 
 ## `capabilities`
 
@@ -55,7 +55,7 @@ capabilities:
 ## Validation
 
 ```bash
-soyaos pack validate .
+soya pack validate .
 ```
 
 The validator is the same code Comet runs at admission time. CI for
