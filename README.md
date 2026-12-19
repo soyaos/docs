@@ -25,20 +25,20 @@ paying a vendor.
 
 ## Local dev
 
-```bash
-bun install
-bun run dev          # http://localhost:3000
-```
+Use Node.js 26.15.1 and npm 12.2.3.
 
-`npm install && npm run dev` also works if you don't have Bun.
+```bash
+npm ci
+npm run dev          # http://localhost:3000
+```
 
 ## 中文 Quickstart
 
-SoyaOS 官方文档站，Docusaurus 3 构建。本地：
+SoyaOS 官方文档站，Docusaurus 3 构建。本地使用 Node.js 26.15.1 和 npm 12.2.3。
 
 ```bash
-bun install
-bun run dev          # http://localhost:3000
+npm ci
+npm run dev          # http://localhost:3000
 ```
 
 构建产物在 `build/`。中文文档放在 `i18n/zh-Hans/` 下（待补）。
@@ -46,14 +46,14 @@ bun run dev          # http://localhost:3000
 ## Deployment
 
 - **Production**: Cloudflare Pages, custom domain `docs.soyaos.ai`.
-- **Build command**: `bun run build` (or `npm run build`).
+- **Build command**: `npm run build`.
 - **Output directory**: `build/`.
 - **Canonical owner**: `soyaos.ai`; `docs.soyaos.ai` is redirect-only.
 
 ## Deploy
 
 `main` is auto-deployed to the Cloudflare Pages project `soyaos-docs`
-by `.github/workflows/deploy.yml` on every push. The custom domain
+by `.github/workflows/deploy.yml` on push unless the head commit message contains `[build only]`. The custom domain
 `docs.soyaos.ai` is bound to that Pages project via the Cloudflare
 dashboard (CNAME `docs` → `soyaos-docs.pages.dev`, "Always Use HTTPS"
 enabled).
